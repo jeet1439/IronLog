@@ -222,3 +222,10 @@ body,.loading-screen,.detail-page{background:#101113;color:#edf0ee}
   .workout-editor .editor-exercise { grid-template-columns: 1fr 1fr; }
   .editor-exercise label:first-of-type { grid-column: 1 / -1; }
 }
+.activity-grid .activity-cell.activity-done {
+  display: grid;
+  place-items: center;
+  color: #17201a;
+  font-size: 12px;
+  font-weight: 700;
+}
